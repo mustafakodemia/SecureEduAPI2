@@ -1,0 +1,6 @@
+@SecureEduApi.Api_HostAddress = http://localhost:5275
+
+GET {{SecureEduApi.Api_HostAddress}}/api/v1/version
+Accept: application/json
+
+###

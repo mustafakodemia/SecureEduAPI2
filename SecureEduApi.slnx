@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="SecureEduApi.Api/SecureEduApi.Api.csproj" />
+  <Project Path="SecureEduApi.Application/SecureEduApi.Application.csproj" />
+  <Project Path="SecureEduApi.Common/SecureEduApi.Common.csproj" />
+  <Project Path="SecureEduApi.Data/SecureEduApi.Data.csproj" />
+  <Project Path="SecureEduApi.Domain/SecureEduApi.Domain.csproj" />
+  <Project Path="SecureEduApi.Infrastructure/SecureEduApi.Infrastructure.csproj" />
+  <Project Path="SecureEduApi.Tests/SecureEduApi.Tests.csproj" />
+</Solution>

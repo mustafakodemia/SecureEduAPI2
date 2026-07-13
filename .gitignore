@@ -1,0 +1,76 @@
+﻿# .NET Core
+[Bb]in/
+[Oo]bj/
+*.[Bb]in
+*.[O]bj
+[Dd]ebug/
+[Rr]elease/
+[Ll]og files/
+[Ll]ogs/
+*.[Ll]og
+*.[Ll]og*
+*.[Dd]ebug
+*.[Rr]elease
+*.xml
+*.pdb
+*.dll
+*.exe
+*.exe.config
+*.[Dl]l[Ll]
+[Ss]ettings
+[Ss]ettings.settings
+[Ll]aunch.[Ss]ettings.[Jj][Ss][Oo][Nn]
+[Ii][Ii][Ss]express/
+*.cache
+*.cache[Cc][Aa][Cc][Hh]
+*.[Ii][Dd][Bb]
+*.[Cc][Aa][Cc][Hh]
+*_i.c
+*_p.c
+*_i64.c
+*_p64.c
+*.ef
+*.dwg
+*.ds_store
+*.idea
+*.[Rr][Ee][Ss]
+*.suo
+*.[Uu][Ss][Ee][Rs][Ss]
+*.[Ll][Oo][Gg]
+*.[Ll][Oo][Gg]* 
+# Visual Studio
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]eta[Dd][Aa][Tt][Aa]/
+# Tests
+[Oo]ut/
+[Rr]e[Ss][Uu][Ll][Tt]s/
+[Tt]est[Rr][Ee][Ss][Uu][Ll][Tt]s/
+[Tt]e[Ss][Tt]Results/
+# Packages
+*.nupkg
+*.snupkg
+# SignResults
+*.SignResults.*
+# Misc
+*.cache
+*.log
+*.[Ll][Oo][Gg]
+*.[Uu][Ss][Ee][Rs][Ss]
+.idea/
+.DS_Store
+Thumbs.db
+*.[Ll][Oo][Gg]

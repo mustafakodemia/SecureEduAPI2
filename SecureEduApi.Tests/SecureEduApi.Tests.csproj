@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" />
+    <PackageReference Include="FluentAssertions" />
+    <PackageReference Include="Moq" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SecureEduApi.Api\SecureEduApi.Api.csproj" />
+    <ProjectReference Include="..\SecureEduApi.Application\SecureEduApi.Application.csproj" />
+    <ProjectReference Include="..\SecureEduApi.Infrastructure\SecureEduApi.Infrastructure.csproj" />
+    <ProjectReference Include="..\SecureEduApi.Domain\SecureEduApi.Domain.csproj" />
+    <ProjectReference Include="..\SecureEduApi.Common\SecureEduApi.Common.csproj" />
+    <ProjectReference Include="..\SecureEduApi.Data\SecureEduApi.Data.csproj" />
+  </ItemGroup>
+</Project>
